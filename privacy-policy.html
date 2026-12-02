@@ -1,43 +1,329 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SomaLunar — Privacy Policy</title>
-<style>
-  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:28px 18px;line-height:1.65;color:#e8edf6;background:#04070d}
-  h1,h2{color:#c4b5fd} h1{margin-bottom:4px} .mu{color:#8e9ab0;font-size:14px}
-  .box{background:#0b0f19;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px;margin:16px 0}
-  a{color:#22d3ee}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Privacy Policy — SomaLunar</title>
+  <meta name="description" content="Official Privacy Policy for SomaLunar (com.somalunar.app), an offline-first, ad-free personal wellness, habit, mood, sleep, diary, and lunar calendar app.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      --bg: #070a12;
+      --surface: #0f1524;
+      --surface-2: #151d31;
+      --border: rgba(255, 255, 255, 0.10);
+      --border-strong: rgba(167, 139, 250, 0.35);
+      --text: #e8edf7;
+      --muted: #9aa7bf;
+      --accent: #a78bfa;
+      --accent-2: #22d3ee;
+      --warn: #fbbf24;
+      --ok: #34d399;
+      --maxw: 860px;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fc;
+        --surface: #ffffff;
+        --surface-2: #f1f4fa;
+        --border: rgba(15, 23, 42, 0.12);
+        --border-strong: rgba(109, 40, 217, 0.28);
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #6d28d9;
+        --accent-2: #0284c7;
+        --warn: #b45309;
+        --ok: #047857;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 28px 20px 64px; }
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 18px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(167, 139, 250, 0.12);
+      border: 1px solid var(--border-strong);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(24px, 4vw, 32px); line-height: 1.2; letter-spacing: -0.02em; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 20px; color: var(--muted); font-size: 13.5px; margin-top: 12px; }
+    .meta strong { color: var(--text); }
+    .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 20px 0 26px; }
+    .sum-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 15px 16px; }
+    .sum-card h3 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent-2); }
+    .sum-card p { margin: 0; font-size: 13.8px; color: var(--muted); }
+    nav.toc { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; margin-bottom: 26px; }
+    nav.toc h2 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; font-size: 14px; }
+    nav.toc li { margin: 5px 0; break-inside: avoid; }
+    nav.toc a { color: var(--accent); text-decoration: none; }
+    nav.toc a:hover { text-decoration: underline; }
+    section.sec { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; margin-bottom: 18px; }
+    section.sec h2 { margin: 0 0 12px; font-size: 19px; letter-spacing: -0.01em; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { margin: 6px 0 14px; padding-left: 22px; }
+    li { margin: 5px 0; }
+    a { color: var(--accent-2); }
+    .callout { background: var(--surface-2); border-left: 3px solid var(--warn); border-radius: 8px; padding: 12px 14px; margin: 12px 0; font-size: 14px; }
+    .callout.info { border-left-color: var(--accent-2); }
+    .callout.ok { border-left-color: var(--ok); }
+    .tbl-wrap { overflow-x: auto; margin: 12px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.8px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: var(--surface-2); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; background: var(--surface-2); padding: 2px 5px; border-radius: 5px; }
+    footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) { nav.toc ol { columns: 1; } header.hero, section.sec { padding: 18px 16px; } }
+    @media print { body { background: #fff; color: #000; font-size: 11.5pt; } header.hero, section.sec, nav.toc, .sum-card { border-color: #cbd5e1; background: #fff; break-inside: avoid; } }
+  </style>
 </head>
 <body>
-<h1>SomaLunar Privacy Policy</h1>
-<p class="mu">Effective Date: November 2026 · App Package: com.somalunar.app</p>
+  <div class="wrap">
+    <header class="hero">
+      <span class="badge">Official Privacy Policy</span>
+      <h1>SomaLunar Privacy Policy</h1>
+      <p>This Privacy Policy explains how <strong>SomaLunar</strong> (Android package <code>com.somalunar.app</code>) handles personal wellness data, on-device storage, local encryption, and your privacy rights.</p>
+      <div class="meta">
+        <span><strong>Effective Date:</strong> December 2, 2026</span>
+        <span><strong>Last Updated:</strong> December 2, 2026</span>
+        <span><strong>App Version:</strong> 2.1.2 (Ad-Free)</span>
+        <span><strong>Developer / Data Fiduciary:</strong> Rupam Raha</span>
+      </div>
+    </header>
 
-<div class="box">
-  <strong>General Wellness Notice:</strong> SomaLunar is a personal wellness, habit, mood, sleep-habit, journaling, and lunar calendar self-tracking app. It is not a medical device and does not provide medical advice, diagnosis, treatment, fertility planning, or contraception.
-</div>
+    <div class="summary-grid" aria-label="Privacy at a glance">
+      <div class="sum-card">
+        <h3>100% On-Device Storage</h3>
+        <p>Your wellness logs, mood, sleep, habits, period calendar, and diary stay strictly on your phone. SomaLunar has no servers and no accounts.</p>
+      </div>
+      <div class="sum-card">
+        <h3>Zero Ads &amp; Zero Trackers</h3>
+        <p>Version 2.1.2 contains no advertising SDKs, no analytics trackers, and collects or shares zero personal or device data with third parties.</p>
+      </div>
+      <div class="sum-card">
+        <h3>Auto Backup Disabled</h3>
+        <p>Android system cloud auto-backup is disabled (<code>allowBackup="false"</code>) so your wellness logs are not silently uploaded to Google Drive.</p>
+      </div>
+    </div>
 
-<h2>1. Local-Only Personal Data Storage</h2>
-<p>All personal information you enter into SomaLunar — including your nickname, profile settings, daily mood/energy/stress check-ins, sleep logs, habit streaks, private journal entries, and optional period calendar dates — is stored <strong>locally on your device</strong>. SomaLunar does not require an account and does not upload your personal logs or journal entries to any external developer server.</p>
+    <nav class="toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#s1">Scope &amp; Non-Medical Wellness Notice</a></li>
+        <li><a href="#s2">Data Stored Locally on Your Device</a></li>
+        <li><a href="#s3">Sensitive Health &amp; Mental-Wellness Data</a></li>
+        <li><a href="#s4">Profile Personalization (Gender &amp; Location)</a></li>
+        <li><a href="#s5">Diary Encryption, PIN Lock &amp; Security Limits</a></li>
+        <li><a href="#s6">Third-Party SDKs, Advertising &amp; Analytics</a></li>
+        <li><a href="#s7">Manual Backups, Exports &amp; User-Initiated Sharing</a></li>
+        <li><a href="#s8">Google Calendar Links &amp; Local Notifications</a></li>
+        <li><a href="#s9">Permissions &amp; Device Access</a></li>
+        <li><a href="#s10">Data Retention &amp; Permanent Deletion</a></li>
+        <li><a href="#s11">Your Privacy Rights (GDPR &amp; India DPDP Act)</a></li>
+        <li><a href="#s12">Children&rsquo;s Privacy (18+ Audience)</a></li>
+        <li><a href="#s13">Changes &amp; Grievance / Contact Information</a></li>
+      </ol>
+    </nav>
 
-<h2>2. Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
-<p>SomaLunar displays banner advertisements provided by <strong>Google AdMob</strong>. On app launch, SomaLunar requests your consent status via Google's User Messaging Platform (UMP) SDK before initializing ads. Ad requests default to <strong>Non-Personalized Ads</strong>. When ads are shown, Google AdMob may collect device identifiers (such as the Android Advertising ID), IP address, app interaction data, and diagnostic information in accordance with your consent choices and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You can review or update your consent choices anytime inside the app under <em>More → Legal &amp; Privacy → Ad &amp; Privacy Preferences</em>.</p>
+    <section class="sec" id="s1">
+      <h2>1. Scope &amp; Non-Medical Wellness Notice</h2>
+      <p>This policy applies to the <strong>SomaLunar</strong> mobile application (<code>com.somalunar.app</code>) distributed via Google Play. By installing and using SomaLunar, you acknowledge the data practices described below.</p>
+      <div class="callout">
+        <strong>General Wellness Only — Not a Medical Device:</strong> SomaLunar is a personal wellness, habit tracking, mood and sleep journaling, guided breathing, and cultural lunar calendar companion. It is <strong>not</strong> a medical device, does <strong>not</strong> diagnose, treat, cure, or prevent any medical or mental-health condition, and is <strong>not</strong> intended for fertility planning, contraception, or clinical decision-making. Always consult a qualified healthcare professional for medical advice.
+      </div>
+    </section>
 
-<h2>3. Future Optional Subscriptions (Google Play Billing)</h2>
-<p>If optional ad-free or premium subscriptions are offered in a future release, all payments will be processed exclusively through Google Play Billing. SomaLunar will never collect or store your payment card details directly.</p>
+    <section class="sec" id="s2">
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>SomaLunar operates on an <strong>offline-first, on-device architecture</strong>. We do not operate backend servers, we do not require account registration, and we do not collect, receive, read, or transmit your personal wellness entries.</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Examples of User-Entered Data</th>
+              <th>Where Stored</th>
+              <th>Collected or Shared?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Profile &amp; Preferences</strong></td>
+              <td>Nickname/name, optional date of birth, height, weight, sleep goal, work-shift pattern, selected country, manually chosen city/coordinates, module toggles.</td>
+              <td>Device WebView <code>localStorage</code></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Mood, Stress &amp; Energy</strong></td>
+              <td>Daily 1&ndash;10 mood, energy, and stress ratings, feeling tags, context notes, euphoria markers, guided breathing duration.</td>
+              <td>Device WebView <code>localStorage</code></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Sleep &amp; Activity Logs</strong></td>
+              <td>Manually entered sleep hours, bedtime/wake time, HRV, resting heart rate, workout duration/distance, wind-down checklist.</td>
+              <td>Device WebView <code>localStorage</code></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Habits &amp; Goals</strong></td>
+              <td>Habit names, targets, daily completions, streaks, Grace Days, weekly goals, 14-day self-experiments.</td>
+              <td>Device WebView <code>localStorage</code></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Period Wellness Calendar</strong></td>
+              <td>Optional period start/end dates, flow level, comfort level, daily feelings (only if Female profile is selected).</td>
+              <td>Device WebView <code>localStorage</code></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>My Diary (Journal)</strong></td>
+              <td>Free-text daily journal entries, diary mood tags, notebook theme.</td>
+              <td>Encrypted ciphertext in <code>localStorage</code> (AES-GCM)</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>On-Device Snapshots</strong></td>
+              <td>Up to 2 automatic weekly recovery snapshots and up to 2 safety snapshots (optional; can be turned off in Settings).</td>
+              <td>Device WebView <code>localStorage</code></td>
+              <td>No</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Android Auto Backup Disabled:</strong> SomaLunar explicitly sets <code>android:allowBackup="false"</code> in its Android manifest. Your local app storage and snapshots are not automatically uploaded by Android&rsquo;s system cloud backup.</p>
+    </section>
 
-<h2>4. Device Permissions</h2>
-<p>SomaLunar follows a least-privilege model. It does <strong>not</strong> request GPS/location permissions or broad storage permissions. Optional notification permission (<code>POST_NOTIFICATIONS</code>) is requested only if you choose to enable local daily reminders.</p>
+    <section class="sec" id="s3">
+      <h2>3. Sensitive Health &amp; Mental-Wellness Data</h2>
+      <p>Mood logs, stress ratings, sleep records, private diary reflections, and optional period calendar logs may qualify as <strong>sensitive health or mental-health data</strong> under applicable privacy laws (including GDPR Article 9 and India&rsquo;s Digital Personal Data Protection Act, 2023).</p>
+      <ul>
+        <li><strong>Legal Basis &amp; Explicit Consent:</strong> Entering any wellness, mood, sleep, diary, or period information is strictly voluntary. By choosing to log these entries on your device, you provide explicit consent for SomaLunar to process them locally to display your charts, streaks, and summaries.</li>
+        <li><strong>Zero External Transmission:</strong> None of your health, mood, diary, or cycle entries leave your device unless you manually export and share a file yourself.</li>
+        <li><strong>Withdrawal of Consent:</strong> You may stop logging at any time, disable individual modules under <em>Settings &rarr; Active modules</em>, or permanently erase all data via <em>Settings &rarr; Backup and restore &rarr; Reset everything</em>.</li>
+      </ul>
+    </section>
 
-<h2>5. Data Export &amp; Deletion</h2>
-<p>You can export your local data at any time via <em>More → Backup and restore</em>. Because personal data is stored locally on your device, you can permanently delete all personal logs and settings at any time by using <em>More → Backup and restore → Reset everything</em> or by uninstalling SomaLunar from your device.</p>
+    <section class="sec" id="s4">
+      <h2>4. Profile Personalization (Gender &amp; Location)</h2>
+      <ul>
+        <li><strong>Gender Selection:</strong> During initial onboarding, you may select <em>Female</em>, <em>Male</em>, or <em>Prefer not to say</em>. This choice is stored locally on your device solely to tailor the app&rsquo;s visual theme and optional modules: Female enables the Period Wellness Calendar, Male enables Vitality Status tracking, and Prefer not to say loads a neutral profile with neither module. Profile storage keys are isolated per profile on-device and are cleared together upon Reset.</li>
+        <li><strong>Location (No GPS):</strong> SomaLunar does <strong>not</strong> request GPS or fine/coarse device location permissions. If you manually choose a city or enter latitude/longitude, those coordinates stay on your device solely to compute offline sunrise, sunset, and Udaya Tithi (local sunrise lunar calendar) times.</li>
+      </ul>
+    </section>
 
-<h2>6. Audience (18+)</h2>
-<p>SomaLunar is intended for adults aged 18 and older and is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+    <section class="sec" id="s5">
+      <h2>5. Diary Encryption, PIN Lock &amp; Security Limits</h2>
+      <ul>
+        <li><strong>My Diary Encryption:</strong> When you enable My Diary, entries are encrypted on-device using <strong>AES-256-GCM</strong> with a random master key wrapped via <strong>PBKDF2-HMAC-SHA-256 (600,000 iterations)</strong> and a random per-install salt derived from your 6-digit PIN, with exponential lockout backoff after repeated failed attempts. Decrypted diary entries are cleared from memory when the app is backgrounded or locked.</li>
+        <li><strong>App Privacy Lock:</strong> The optional app-level PIN lock acts as an on-device privacy screen to deter casual access when reopening the app.</li>
+        <li><strong>Important Security Limitation:</strong> Local on-device encryption protects against casual snooping, but a 6-digit numeric PIN has finite entropy and cannot protect against a compromised/rooted device, malware with root access, or someone who knows your PIN or recovery answers. Always protect your device with a strong Android screen lock.</li>
+        <li><strong>Plaintext Local Logs &amp; Snapshots:</strong> Non-diary wellness logs (mood, sleep, habits, period dates) and automatic on-device snapshots are stored in standard app-private WebView storage (not encrypted with your diary PIN).</li>
+      </ul>
+    </section>
 
-<h2>7. Contact</h2>
-<p>For privacy questions or support, please contact the developer at: <strong>rupamraha89rr@gmail.com</strong></p>
+    <section class="sec" id="s6">
+      <h2>6. Third-Party SDKs, Advertising &amp; Analytics</h2>
+      <div class="callout ok">
+        <strong>Ad-Free &amp; Tracker-Free:</strong> SomaLunar v2.1.2 does <strong>not</strong> include Google AdMob, advertising identifiers (<code>AD_ID</code>), third-party analytics SDKs, or crash-reporting trackers. No personal, health, or device data is collected or shared with any third party.
+      </div>
+      <p>If advertising or optional cloud backup features are introduced in a future version of SomaLunar, this Privacy Policy and the Google Play Data Safety section will be updated before release.</p>
+    </section>
+
+    <section class="sec" id="s7">
+      <h2>7. Manual Backups, Exports &amp; User-Initiated Sharing</h2>
+      <p>Because SomaLunar stores data only on your device, you may choose to export a backup file (<code>.json</code>), spreadsheet (<code>.csv</code>), calendar file (<code>.ics</code>), or monthly diary PDF (<code>.pdf</code>).</p>
+      <ul>
+        <li><strong>User-Initiated Only:</strong> Export files are generated strictly when you tap an export button and choose a destination via Android&rsquo;s system Share sheet (such as Google Drive, Files, or email). SomaLunar never writes to public shared folders automatically. Once shared, that file is governed by the privacy policy of the destination service you selected.</li>
+        <li><strong>Backup &amp; Export Encryption Notice:</strong> Standard JSON backups store wellness logs (mood, sleep, habits, period dates) in plaintext JSON so you can inspect or restore them, while My Diary entries are included only as <strong>AES-256-GCM encrypted ciphertext</strong> alongside their wrapped key metadata and recovery question text (plaintext diary entries are never written to JSON backups). Exported CSV, monthly PDF, and UTF-8 TXT diary files are unencrypted. Store all exported files only in trusted, password-protected locations.</li>
+        <li><strong>Temporary Cache Cleanup:</strong> Temporary export files written to SomaLunar&rsquo;s private cache directory for Android sharing are automatically purged on your next app launch, if you cancel sharing, or whenever you run <em>Reset everything</em>.</li>
+      </ul>
+    </section>
+
+    <section class="sec" id="s8">
+      <h2>8. Google Calendar Links &amp; Local Notifications</h2>
+      <ul>
+        <li><strong>Google Calendar Deep Links:</strong> In <em>Settings &rarr; Reminders</em>, SomaLunar provides optional links to add a generic daily reminder (&ldquo;SomaLunar: morning check-in&rdquo; or &ldquo;evening check-in&rdquo;) to Google Calendar. Clicking a link asks for your confirmation before opening <code>calendar.google.com</code> in your browser, where Google&rsquo;s Privacy Policy applies.</li>
+        <li><strong>Local Notifications:</strong> Daily reminders are scheduled locally on your phone using Android notifications. SomaLunar uses generic reminder text and does not include cycle, mood, sleep, or private diary content on your lock screen.</li>
+      </ul>
+    </section>
+
+    <section class="sec" id="s9">
+      <h2>9. Permissions &amp; Device Access</h2>
+      <p>SomaLunar follows a least-privilege permission model:</p>
+      <ul>
+        <li><code>INTERNET</code>: Used only when you explicitly tap an external link (such as opening this Privacy Policy or an optional Google Calendar reminder link).</li>
+        <li><code>POST_NOTIFICATIONS</code>: Optional; requested only in context when you tap <em>Enable system notifications</em> for daily local reminders.</li>
+        <li><code>RECEIVE_BOOT_COMPLETED</code> &amp; <code>WAKE_LOCK</code>: Standard Android system permissions merged by Capacitor Local Notifications and AndroidX WorkManager so your scheduled local reminders survive device reboots reliably.</li>
+        <li><strong>Not Requested:</strong> SomaLunar does <strong>not</strong> request Advertising ID (<code>AD_ID</code>), GPS/location, camera, microphone, contacts, SMS, call logs, exact alarms, or broad external storage permissions.</li>
+      </ul>
+    </section>
+
+    <section class="sec" id="s10">
+      <h2>10. Data Retention &amp; Permanent Deletion</h2>
+      <ul>
+        <li><strong>Retention Period:</strong> Your local data remains on your device for as long as SomaLunar is installed and you choose to keep it. Automatic on-device snapshots are capped at the 2 most recent weekly copies (and can be disabled in Settings).</li>
+        <li><strong>In-App Permanent Erasure:</strong> Go to <em>Settings (gear icon) &rarr; Backup and restore &rarr; Reset everything</em> and type <code>RESET</code>. This permanently deletes all local logs, habits, encrypted diary entries, profile keys, on-device snapshots, temporary cached export files, and all pending local notifications.</li>
+        <li><strong>Uninstall Erasure:</strong> Uninstalling SomaLunar removes all app-private data from your device. (Files you manually exported to Google Drive or another app must be deleted directly from those services.)</li>
+      </ul>
+    </section>
+
+    <section class="sec" id="s11">
+      <h2>11. Your Privacy Rights (GDPR &amp; India DPDP Act, 2023)</h2>
+      <p>Depending on your jurisdiction—including the European Economic Area (EEA/UK GDPR) and India (Digital Personal Data Protection Act, 2023)—you have the right to access, correct, export, restrict, or erase your personal data, and to withdraw consent at any time.</p>
+      <ul>
+        <li><strong>Self-Service Control:</strong> Because all SomaLunar wellness data lives exclusively on your device, you can exercise access, correction, portability (JSON/CSV/PDF export), and erasure (<em>Reset everything</em>) directly inside the app with immediate effect.</li>
+        <li><strong>Right to Nominate &amp; Grievance Redressal (India DPDP Act):</strong> Users in India may contact our Grievance Officer below for any privacy inquiry or complaint, and have the right to approach the Data Protection Board of India if a grievance remains unresolved.</li>
+      </ul>
+    </section>
+
+    <section class="sec" id="s12">
+      <h2>12. Children&rsquo;s Privacy (18+ Audience)</h2>
+      <p>SomaLunar is intended for adults aged <strong>18 and older</strong> and includes an 18+ confirmation during onboarding. We do not knowingly collect personal data from children under 18. If a minor has stored personal entries on a shared device, please clear the app&rsquo;s data using <em>Reset everything</em> or uninstall the app.</p>
+    </section>
+
+    <section class="sec" id="s13">
+      <h2>13. Changes &amp; Grievance / Contact Information</h2>
+      <p>We may update this Privacy Policy whenever SomaLunar&rsquo;s features or legal requirements change. The updated version will be published at this URL with a revised &ldquo;Last Updated&rdquo; date.</p>
+      <div class="callout ok">
+        <strong>Data Controller / Grievance Officer (India DPDP Act &amp; GDPR Contact):</strong><br>
+        <strong>Name:</strong> Rupam Raha (Developer, SomaLunar)<br>
+        <!-- TODO BEFORE PUBLISHING: Replace the placeholder below with your official Play Console support email -->
+        <strong>Email:</strong> <code>[rupamraha89rr@gmail.com]</code><br>
+        <strong>Location:</strong> West Bengal, India<br>
+        <strong>Response Time:</strong> We aim to acknowledge and respond to privacy inquiries within 7 business days (and within statutory timelines under GDPR and the India DPDP Act, 2023).
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 SomaLunar (com.somalunar.app). All rights reserved.
+    </footer>
+  </div>
 </body>
 </html>
