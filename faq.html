@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020408">
+<title>SomaLunar — User Guide &amp; FAQ</title>
+<style>
+:root{
+  --bg0:#020408;--bg1:#080d18;--card:rgba(16,22,36,.92);--card2:rgba(255,255,255,.035);
+  --bd:rgba(255,255,255,.085);--bdt:rgba(255,255,255,.16);
+  --tx:#edf2fa;--mu:#94a3b8;--v:#a78bfa;--c:#22d3ee;--a:#fbbf24;--em:#34d399;
+  --f:'Quicksand',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:linear-gradient(180deg,var(--bg0),var(--bg1)) fixed;color:var(--tx);font:400 15px/1.6 var(--f);-webkit-font-smoothing:antialiased}
+body{margin:0 auto;max-width:680px;min-height:100dvh;padding:24px 16px 56px}
+body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 36% at 12% 0%,rgba(124,58,237,.24),transparent 70%),radial-gradient(50% 34% at 96% 24%,rgba(34,211,238,.12),transparent 70%)}
+.hero{text-align:center;padding:8px 4px 20px}
+.brand{display:inline-flex;align-items:center;gap:8px;padding:7px 18px;border-radius:999px;background:linear-gradient(165deg,#182034,#0b101d);border:1px solid rgba(196,181,253,.24);box-shadow:0 8px 24px rgba(0,0,0,.5);font:700 17px var(--f);margin-bottom:14px}
+.brand svg{width:18px;height:18px}
+.brand span{background:linear-gradient(95deg,#eef2ff,#c4b5fd 50%,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{margin:0 0 6px;font:700 26px/1.2 var(--f);letter-spacing:-.02em}
+.sub{margin:0 auto;max-width:460px;color:var(--mu);font-size:14px}
+.trust{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.32);color:#a7f3d0;font:600 12px var(--f)}
+.search-wrap{position:sticky;top:10px;z-index:20;margin:10px 0 18px}
+.search{width:100%;min-height:46px;padding:11px 16px;border-radius:16px;background:rgba(10,15,26,.92);border:1px solid var(--bdt);color:var(--tx);font:500 15px var(--f);outline:none;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.search:focus{border-color:var(--v);box-shadow:0 0 0 3px rgba(167,139,250,.22),0 10px 28px rgba(0,0,0,.45)}
+.quick-nav{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}
+.quick-nav a{text-decoration:none;padding:6px 12px;border-radius:999px;background:var(--card2);border:1px solid var(--bd);color:var(--tx);font:600 12.5px var(--f);transition:border-color .2s,background .2s}
+.quick-nav a:hover{border-color:rgba(167,139,250,.5);background:rgba(167,139,250,.12)}
+.grp{margin-bottom:22px}
+.grp-title{display:flex;align-items:center;gap:8px;margin:0 0 10px 4px;font:700 15px var(--f);color:var(--v)}
+.grp-title i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+details{background:var(--card);border:1px solid var(--bd);border-top-color:var(--bdt);border-radius:18px;margin-bottom:9px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.38)}
+summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;font:600 15px/1.38 var(--f);color:var(--tx)}
+summary::-webkit-details-marker{display:none}
+.chev{width:18px;height:18px;color:var(--mu);flex:none;transition:transform .25s ease}
+details[open]>summary .chev{transform:rotate(180deg);color:var(--c)}
+.ans{padding:0 16px 15px;color:#d6e0f0;font-size:14.2px;line-height:1.62;border-top:1px solid rgba(255,255,255,.06);padding-top:12px}
+.ans p{margin:0 0 8px}.ans p:last-child{margin-bottom:0}
+.ans ul{margin:4px 0 6px;padding-left:18px}.ans li{margin:4px 0}
+.tip{margin-top:8px;padding:9px 12px;border-radius:12px;background:rgba(34,211,238,.08);border-left:3px solid var(--c);font-size:13.2px;color:#dff7fc}
+.empty{display:none;text-align:center;padding:28px 16px;color:var(--mu);background:var(--card2);border:1px solid var(--bd);border-radius:18px}
+footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--bd);text-align:center;color:var(--mu);font-size:12.5px;line-height:1.6}
+footer a{color:var(--c);text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 14.2A7.5 7.5 0 1 1 9.8 5.5a6 6 0 0 0 8.7 8.7z" fill="#c4b5fd"/><path d="M17.5 3.6l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" fill="#67e8f9"/></svg>
+    <span>SomaLunar</span>
+  </div>
+  <h1>User Guide &amp; FAQ</h1>
+  <p class="sub">Short, plain-language answers to help you get the most out of SomaLunar—without any overwhelm.</p>
+  <div class="trust">
+    <span class="pill">100% Offline</span>
+    <span class="pill">Private on your phone</span>
+    <span class="pill">Ad-free</span>
+  </div>
+</div>
+
+<div class="search-wrap">
+  <input class="search" id="q" type="search" placeholder="Search a question (e.g., breathing, PIN, backup, sleep, shift)…" aria-label="Search FAQ">
+</div>
+
+<nav class="quick-nav" aria-label="Topics">
+  <a href="#start">Getting Started</a>
+  <a href="#checkin">Check-In &amp; Sleep</a>
+  <a href="#breathing">Guided Breathing</a>
+  <a href="#habits">Habits &amp; Grace Days</a>
+  <a href="#diary">My Diary &amp; PIN</a>
+  <a href="#lunar">Lunar Calendar</a>
+  <a href="#patterns">Patterns &amp; Insights</a>
+  <a href="#privacy">Privacy &amp; Backups</a>
+</nav>
+
+<section class="grp" id="start">
+  <h2 class="grp-title"><i></i>Getting Started</h2>
+
+  <details open>
+    <summary><span>How do I keep the app simple and uncluttered?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Use only the tools you actually want. Open <b>Settings (gear icon) → Active modules</b> and switch off anything you don't need right now.</p>
+      <p class="tip">Turning a module off only hides it—your saved history is never deleted and returns whenever you switch it back on.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>What is the fastest way to use SomaLunar every day?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Stick to the <b>60-Second Daily Check-In</b> on the Today tab. In three quick taps you log your mood, tick today's habits, and optionally add a one-line note to your diary. Once saved, the card folds neatly out of your way.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" id="checkin">
+  <h2 class="grp-title"><i></i>Daily Check-In, Sleep &amp; Shifts</h2>
+
+  <details>
+    <summary><span>Do I need a smartwatch or smart ring to use SomaLunar?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Not at all. Go to <b>Settings → Profile, sleep &amp; schedule → Sleep tracking</b> and pick what fits you:</p>
+      <ul>
+        <li><b>Sleep device:</b> logs hours, bedtime, HRV, and resting heart rate.</li>
+        <li><b>Sleep only:</b> hides wearable fields and keeps just hours and bed/wake times.</li>
+        <li><b>I don't track sleep:</b> hides sleep logging completely.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>How does Shift Work mode help rotating schedules?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Turn on <b>Shift work</b> under <b>Settings → Profile, sleep &amp; schedule</b>. You can set separate reminder times for Day shifts, Night shifts, and Off days, and tag each day on Today so recovery notes adapt to 24-hour rest rather than rigid clock times.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>How do I edit or log a past date?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>On Today, open <b>Full daily log &amp; past dates</b>, pick any previous date, update your numbers or notes, and tap <b>Save day</b>. For habits, just tap the <b>&lsaquo;</b> arrow next to the date at the top of the Habits tab.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" id="breathing">
+  <h2 class="grp-title"><i></i>Guided Breathing</h2>
+
+  <details>
+    <summary><span>Which breathing technique should I pick?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <ul>
+        <li><b>Relax (5-0-5-0):</b> Smooth, equal inhale and exhale to settle tension anytime.</li>
+        <li><b>Focus (4-4-4-4):</b> Steady box breathing before deep work or tough moments.</li>
+        <li><b>Wind down (4-5-8-0):</b> Longer exhale (2× inhale) to help your body downshift before rest.</li>
+        <li><b>Custom:</b> Adjust any phase with + / &minus; and tap <b>Save as Custom</b>.</li>
+      </ul>
+      <p class="tip">You can mix and match Breath Swell, Rainforest Rain, Zen Bell, and Voice Guide—or turn all audio off for silent visual pacing.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>How are my breathing days tracked?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Finishing a session saves your minutes to today's log automatically. You'll see your weekly count on Today's Guided Breathing card, and tapping <b>Breathing tracker</b> inside Guided Breathing opens your 7-day dot strip, streak, and monthly minutes.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" id="habits">
+  <h2 class="grp-title"><i></i>Habits &amp; Grace Days</h2>
+
+  <details>
+    <summary><span>What is a Grace Day?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Life happens—travel, illness, or exhausting shifts shouldn't erase weeks of consistency. Tap <b>Grace</b> on the Habits header to mark a rest day. You get <b>1 Grace Day per week</b> to pause your streak safely without breaking it.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>What is the difference between Yes/No and Measurable habits?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Use <b>Yes / No</b> for simple daily actions (like "Meditate"). Use <b>Measurable</b> when you want a unit and daily target (like "Walk 30 min" or "Read 15 pages"). Even partial progress gets credited with a half-filled dot so showing up always counts.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" id="diary">
+  <h2 class="grp-title"><i></i>My Diary &amp; PIN</h2>
+
+  <details>
+    <summary><span>How is My Diary kept private?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Your diary pages are encrypted directly on your phone using your personal 6-digit PIN before being saved. Nothing is uploaded to any server, and not even the developer can read your writing.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>What if I forget my Diary PIN?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Tap <b>Forgot PIN?</b> on the unlock screen and answer the two security questions you set up. That lets you pick a new 6-digit PIN while keeping all your existing pages intact.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>When should I use PDF vs. Export Text (Non-English)?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Use <b>Export month (PDF)</b> for a nicely formatted English journal keepsake. If you write in non-English scripts (such as Bengali, Hindi, Tamil, or Arabic) or use lots of emojis, use <b>Export Text (Non-English)</b> so every single character exports cleanly.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" id="lunar">
+  <h2 class="grp-title"><i></i>Moon Rhythm &amp; Lunar Calendar</h2>
+
+  <details>
+    <summary><span>What do Paksha, Tithi, Purnima, and Amavasya mean?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <ul>
+        <li><b>Paksha:</b> Each lunar month has two 15-day halves—<b>Shukla</b> (waxing toward Full Moon) and <b>Krishna</b> (waning toward New Moon).</li>
+        <li><b>Tithi:</b> A lunar day (1 to 15) within each half.</li>
+        <li><b>Purnima &amp; Amavasya:</b> Full Moon and New Moon.</li>
+      </ul>
+      <p class="tip">You can tap the Tithi name right on the Today Moon card anytime for a quick refresher.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>Why does SomaLunar ask for my city (without GPS)?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Your city's coordinates are used purely offline on your phone to calculate accurate local sunrise, sunset, and Udaya Tithi (sunrise lunar day). SomaLunar never requests GPS or location permission.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" id="patterns">
+  <h2 class="grp-title"><i></i>Patterns &amp; Deep Insights</h2>
+
+  <details>
+    <summary><span>How many days of logging do I need before insights appear?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <ul>
+        <li><b>3+ days:</b> Early trends and personal summaries begin.</li>
+        <li><b>5+ days:</b> Personal sleep/HRV baseline unlocks.</li>
+        <li><b>7–10+ days:</b> Weekday habit patterns and reliable correlations appear.</li>
+      </ul>
+      <p>Everything is computed privately on your device—no AI cloud or external servers are used.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>How does the Female Cycle calendar work?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>When you select the Female profile during setup, the Cycle tab estimates your current phase, adapts cycle length automatically after 2+ logged starts, and can ease physically demanding habit targets by 25% during the late Luteal phase (Luteal Grace). It is a general wellness calendar only—not medical advice or contraception.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" id="privacy">
+  <h2 class="grp-title"><i></i>Privacy, Backups &amp; Changing Phones</h2>
+
+  <details>
+    <summary><span>What happens to my data if I uninstall the app or change phones?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Because SomaLunar stores everything strictly on your phone (with zero cloud sync), uninstalling removes your data. Before switching phones or reinstalling, go to <b>Settings → Privacy, backup &amp; goals → Save or share a backup file</b> and save it somewhere private (like your own Drive or Files folder).</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>How do I restore a backup safely?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Tap <b>Restore from a backup file</b> and pick your saved <code>.json</code> file. SomaLunar shows a preview first and automatically saves a safety copy of your current data before replacing or merging.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>My daily reminder notifications aren't arriving on time. What should I check?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Open <b>Settings → Reminders &amp; calendar</b> and tap <b>Send test</b>. If reminders are delayed when your screen is off, open your Android phone's <b>App Info → SomaLunar → Battery</b> and set it to <b>Unrestricted</b> so Android doesn't put alarms to sleep.</p>
+    </div>
+  </details>
+</section>
+
+<div class="empty" id="empty">No matching questions found. Try a shorter keyword like <b>sleep</b>, <b>PIN</b>, or <b>backup</b>.</div>
+
+<footer>
+  <p>SomaLunar is a general wellness companion and not a medical tool.</p>
+  <p><a href="./privacy-policy.html">Privacy Policy</a> · SomaLunar v2.1.9</p>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q'), empty = document.getElementById('empty');
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.grp'));
+  q.addEventListener('input', function(){
+    var term = q.value.trim().toLowerCase(), total = 0;
+    groups.forEach(function(g){
+      var items = Array.prototype.slice.call(g.querySelectorAll('details')), shown = 0;
+      items.forEach(function(d){
+        var match = !term || d.textContent.toLowerCase().indexOf(term) !== -1;
+        d.style.display = match ? '' : 'none';
+        if(match){ shown++; total++; if(term) d.open = true; }
+      });
+      g.style.display = shown ? '' : 'none';
+    });
+    empty.style.display = total ? 'none' : 'block';
+  });
+})();
+</script>
+</body>
+</html>
