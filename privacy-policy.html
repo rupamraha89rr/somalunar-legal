@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Privacy Policy — SomaLunar</title>
-  <meta name="description" content="Official Privacy Policy for SomaLunar (com.somalunar.app), an offline-first, ad-free personal wellness, habit, mood, sleep, diary, and lunar calendar app.">
+  <meta name="description" content="Official Privacy Policy for SomaLunar (com.somalunar.app), an offline-first, ad-free personal wellness, habit, mood, sleep, optional fitness, diary, and lunar calendar app.">
   <meta name="robots" content="index, follow">
   <style>
     :root {
@@ -110,8 +110,8 @@
       <p>This Privacy Policy explains how <strong>SomaLunar</strong> (Android package <code>com.somalunar.app</code>) handles personal wellness data, on-device storage, local encryption, and your privacy rights.</p>
       <div class="meta">
         <span><strong>Effective Date:</strong> December 2, 2026</span>
-        <span><strong>Last Updated:</strong> December 2, 2026</span>
-        <span><strong>App Version:</strong> 2.1.4 (Ad-Free)</span>
+        <span><strong>Last Updated:</strong> December 16, 2026</span>
+        <span><strong>App Version:</strong> 2.1.12 (Ad-Free)</span>
         <span><strong>Developer / Data Fiduciary:</strong> Rupam Raha</span>
       </div>
     </header>
@@ -119,11 +119,11 @@
     <div class="summary-grid" aria-label="Privacy at a glance">
       <div class="sum-card">
         <h3>100% On-Device Storage</h3>
-        <p>Your wellness logs, mood, sleep, habits, period calendar, and diary stay strictly on your phone. SomaLunar has no servers and no accounts.</p>
+        <p>Your wellness logs, mood, sleep, optional manual workouts, habits, period calendar, and diary stay strictly on your phone. SomaLunar has no servers and no accounts.</p>
       </div>
       <div class="sum-card">
         <h3>Zero Ads &amp; Zero Trackers</h3>
-        <p>Version 2.1.4 contains no advertising SDKs, no analytics trackers, and collects or shares zero personal or device data with third parties.</p>
+        <p>SomaLunar v2.1.12 contains no advertising SDKs, no analytics trackers, no cloud AI uploads, and collects or shares zero personal or device data with third parties.</p>
       </div>
       <div class="sum-card">
         <h3>Auto Backup Disabled</h3>
@@ -141,7 +141,7 @@
         <li><a href="#s5">Diary Encryption, PIN Lock &amp; Security Limits</a></li>
         <li><a href="#s6">Third-Party SDKs, Advertising &amp; Analytics</a></li>
         <li><a href="#s7">Manual Backups, Exports &amp; User-Initiated Sharing</a></li>
-        <li><a href="#s8">Google Calendar Links &amp; Local Notifications</a></li>
+        <li><a href="#s8">Home-Screen Widget, Calendar Links &amp; Local Notifications</a></li>
         <li><a href="#s9">Permissions &amp; Device Access</a></li>
         <li><a href="#s10">Data Retention &amp; Permanent Deletion</a></li>
         <li><a href="#s11">Your Privacy Rights (GDPR &amp; India DPDP Act)</a></li>
@@ -154,13 +154,13 @@
       <h2>1. Scope &amp; Non-Medical Wellness Notice</h2>
       <p>This policy applies to the <strong>SomaLunar</strong> mobile application (<code>com.somalunar.app</code>) distributed via Google Play. By installing and using SomaLunar, you acknowledge the data practices described below.</p>
       <div class="callout">
-        <strong>General Wellness Only — Not a Medical Device:</strong> SomaLunar is a personal wellness, habit tracking, mood and sleep journaling, guided breathing, and cultural lunar calendar companion. It is <strong>not</strong> a medical device, does <strong>not</strong> diagnose, treat, cure, or prevent any medical or mental-health condition, and is <strong>not</strong> intended for fertility planning, contraception, or clinical decision-making. Always consult a qualified healthcare professional for medical advice.
+        <strong>General Wellness Only — Not a Medical Device:</strong> SomaLunar is a personal wellness, habit tracking, mood and sleep journaling, optional manual fitness logging, guided breathing, and cultural lunar calendar companion. It is <strong>not</strong> a medical device, does <strong>not</strong> diagnose, treat, cure, or prevent any medical or mental-health condition, and is <strong>not</strong> intended for fertility planning, contraception, or clinical decision-making. Always consult a qualified healthcare professional for medical advice.
       </div>
     </section>
 
     <section class="sec" id="s2">
       <h2>2. Data Stored Locally on Your Device</h2>
-      <p>SomaLunar operates on an <strong>offline-first, on-device architecture</strong>. We do not operate backend servers, we do not require account registration, and we do not collect, receive, read, or transmit your personal wellness entries.</p>
+      <p>SomaLunar operates on an <strong>offline-first, on-device architecture</strong>. We do not operate backend servers, we do not require account registration, and we do not collect, receive, read, or transmit your personal wellness entries. All insights—including the on-device <em>Mindset Mirror</em> diary reflection and optional workout load summaries—are computed 100% locally on your phone with zero external AI or cloud processing.</p>
       <div class="tbl-wrap">
         <table>
           <thead>
@@ -174,7 +174,7 @@
           <tbody>
             <tr>
               <td><strong>Profile &amp; Preferences</strong></td>
-              <td>Nickname/name, optional date of birth, height, weight, sleep goal, work-shift pattern, selected country, manually chosen city/coordinates, module toggles.</td>
+              <td>Nickname/name, sleep goal, work-shift pattern, selected country, manually chosen city/coordinates, module toggles.</td>
               <td>Device WebView <code>localStorage</code></td>
               <td>No</td>
             </tr>
@@ -185,14 +185,20 @@
               <td>No</td>
             </tr>
             <tr>
-              <td><strong>Sleep &amp; Activity Logs</strong></td>
-              <td>Manually entered sleep hours, bedtime/wake time, HRV, resting heart rate, workout duration/distance, wind-down checklist.</td>
+              <td><strong>Sleep &amp; Recovery Logs</strong></td>
+              <td>Manually entered bedtime, wake time, daytime naps, sleep hours, optional HRV and resting heart rate, wind-down checklist.</td>
+              <td>Device WebView <code>localStorage</code></td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Workouts &amp; Fitness (Optional)</strong></td>
+              <td>Off by default; if enabled, stores manually logged activity type, duration, average/max heart rate, energy burned (kcal), perceived effort (RPE), distance, 1-minute HR recovery, and local training load.</td>
               <td>Device WebView <code>localStorage</code></td>
               <td>No</td>
             </tr>
             <tr>
               <td><strong>Habits &amp; Goals</strong></td>
-              <td>Habit names, targets, daily completions, streaks, Grace Days, weekly goals, 14-day self-experiments.</td>
+              <td>Habit names, targets, daily completions, streaks, Grace Days, weekly/monthly goals, 14-day self-experiments.</td>
               <td>Device WebView <code>localStorage</code></td>
               <td>No</td>
             </tr>
@@ -204,8 +210,14 @@
             </tr>
             <tr>
               <td><strong>My Diary (Journal)</strong></td>
-              <td>Free-text daily journal entries, diary mood tags, notebook theme.</td>
-              <td>Encrypted ciphertext in <code>localStorage</code> (AES-GCM)</td>
+              <td>Free-text daily journal entries, optional diary mood tags, notebook theme and font.</td>
+              <td>Encrypted ciphertext in <code>localStorage</code> (AES-256-GCM)</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Home-Screen Widget Summary</strong></td>
+              <td>Non-sensitive daily summary only (current lunar day, illumination %, and habit completion count). Private diary text is never stored here.</td>
+              <td>App-private Android <code>SharedPreferences</code></td>
               <td>No</td>
             </tr>
             <tr>
@@ -222,18 +234,18 @@
 
     <section class="sec" id="s3">
       <h2>3. Sensitive Health &amp; Mental-Wellness Data</h2>
-      <p>Mood logs, stress ratings, sleep records, private diary reflections, and optional period calendar logs may qualify as <strong>sensitive health or mental-health data</strong> under applicable privacy laws (including GDPR Article 9 and India&rsquo;s Digital Personal Data Protection Act, 2023).</p>
+      <p>Mood logs, stress ratings, sleep records, optional manually entered fitness metrics, private diary reflections, and optional period calendar logs may qualify as <strong>sensitive health or mental-health data</strong> under applicable privacy laws (including GDPR Article 9 and India&rsquo;s Digital Personal Data Protection Act, 2023).</p>
       <ul>
-        <li><strong>Legal Basis &amp; Explicit Consent:</strong> Entering any wellness, mood, sleep, diary, or period information is strictly voluntary. By choosing to log these entries on your device, you provide explicit consent for SomaLunar to process them locally to display your charts, streaks, and summaries.</li>
-        <li><strong>Zero External Transmission:</strong> None of your health, mood, diary, or cycle entries leave your device unless you manually export and share a file yourself.</li>
-        <li><strong>Withdrawal of Consent:</strong> You may stop logging at any time, disable individual modules under <em>Settings &rarr; Active modules</em>, or permanently erase all data via <em>Settings &rarr; Backup and restore &rarr; Reset everything</em>.</li>
+        <li><strong>Legal Basis &amp; Explicit Consent:</strong> Entering any wellness, mood, sleep, fitness, diary, or period information is strictly voluntary and manual. By choosing to log these entries on your device, you provide explicit consent for SomaLunar to process them locally to display your charts, streaks, and summaries.</li>
+        <li><strong>Zero External Transmission:</strong> None of your health, mood, fitness, diary, or cycle entries leave your device unless you manually export and share a file yourself. SomaLunar does not use your data for advertising, profiling, employment, or insurance eligibility decisions.</li>
+        <li><strong>Withdrawal of Consent:</strong> You may stop logging at any time, disable individual modules under <em>Settings &rarr; Active modules</em>, or permanently erase all data via <em>Settings &rarr; About &amp; reset &rarr; Reset everything</em>.</li>
       </ul>
     </section>
 
     <section class="sec" id="s4">
       <h2>4. Profile Personalization (Gender &amp; Location)</h2>
       <ul>
-        <li><strong>Gender Selection:</strong> During initial onboarding, you may select <em>Female</em>, <em>Male</em>, or <em>Prefer not to say</em>. This choice is stored locally on your device solely to tailor the app&rsquo;s visual theme and optional modules: Female enables the Period Wellness Calendar, Male enables Vitality Status tracking, and Prefer not to say loads a neutral profile with neither module. Profile storage keys are isolated per profile on-device and are cleared together upon Reset.</li>
+        <li><strong>Gender Selection:</strong> During initial onboarding, you may select <em>Female</em>, <em>Male</em>, or <em>Prefer not to say</em>. This choice is stored locally on your device solely to tailor the app&rsquo;s visual theme and optional modules: Female enables the Rose theme and the optional Period Wellness Calendar, while Male and Prefer not to say load the Cosmic theme without period tracking. Profile storage is cleared together upon Reset.</li>
         <li><strong>Location (No GPS):</strong> SomaLunar does <strong>not</strong> request GPS or fine/coarse device location permissions. If you manually choose a city or enter latitude/longitude, those coordinates stay on your device solely to compute offline sunrise, sunset, and Udaya Tithi (local sunrise lunar calendar) times.</li>
       </ul>
     </section>
@@ -241,36 +253,37 @@
     <section class="sec" id="s5">
       <h2>5. Diary Encryption, PIN Lock &amp; Security Limits</h2>
       <ul>
-        <li><strong>My Diary Encryption:</strong> When you enable My Diary, entries are encrypted on-device using <strong>AES-256-GCM</strong> with a random master key wrapped via <strong>PBKDF2-HMAC-SHA-256 (600,000 iterations)</strong> and a random per-install salt derived from your 6-digit PIN, with exponential lockout backoff after repeated failed attempts. Decrypted diary entries are cleared from memory when the app is backgrounded or locked.</li>
+        <li><strong>My Diary Encryption &amp; Instant Lock:</strong> When you enable My Diary, entries are encrypted on-device using <strong>AES-256-GCM</strong> with a random master key wrapped via <strong>PBKDF2-HMAC-SHA-256 (600,000 iterations)</strong> and a random per-install salt derived from your 6-digit PIN, with exponential lockout backoff after repeated failed attempts. Whenever you lock your phone or switch away from SomaLunar, any open diary draft is automatically encrypted and saved, and the decryption key is cleared from memory immediately so your PIN is required again on return.</li>
         <li><strong>App Privacy Lock:</strong> The optional app-level PIN lock acts as an on-device privacy screen to deter casual access when reopening the app.</li>
         <li><strong>Important Security Limitation:</strong> Local on-device encryption protects against casual snooping, but a 6-digit numeric PIN has finite entropy and cannot protect against a compromised/rooted device, malware with root access, or someone who knows your PIN or recovery answers. Always protect your device with a strong Android screen lock.</li>
-        <li><strong>Plaintext Local Logs &amp; Snapshots:</strong> Non-diary wellness logs (mood, sleep, habits, period dates) and automatic on-device snapshots are stored in standard app-private WebView storage (not encrypted with your diary PIN).</li>
+        <li><strong>Plaintext Local Logs &amp; Snapshots:</strong> Non-diary wellness logs (mood, sleep, optional workouts, habits, period dates) and automatic on-device snapshots are stored in standard app-private WebView storage (not encrypted with your diary PIN).</li>
       </ul>
     </section>
 
     <section class="sec" id="s6">
       <h2>6. Third-Party SDKs, Advertising &amp; Analytics</h2>
       <div class="callout ok">
-        <strong>Ad-Free &amp; Tracker-Free:</strong> SomaLunar v2.1.4 does <strong>not</strong> include Google AdMob, advertising identifiers (<code>AD_ID</code>), third-party analytics SDKs, or crash-reporting trackers. No personal, health, or device data is collected or shared with any third party.
+        <strong>Ad-Free &amp; Tracker-Free:</strong> SomaLunar v2.1.12 does <strong>not</strong> include Google AdMob, advertising identifiers (<code>AD_ID</code>), third-party analytics SDKs, or crash-reporting trackers. No personal, health, or device data is collected or shared with any third party.
       </div>
       <p>If advertising or optional cloud backup features are introduced in a future version of SomaLunar, this Privacy Policy and the Google Play Data Safety section will be updated before release.</p>
     </section>
 
     <section class="sec" id="s7">
       <h2>7. Manual Backups, Exports &amp; User-Initiated Sharing</h2>
-      <p>Because SomaLunar stores data only on your device, you may choose to export a backup file (<code>.json</code>), spreadsheet (<code>.csv</code>), calendar file (<code>.ics</code>), or monthly diary PDF (<code>.pdf</code>).</p>
+      <p>Because SomaLunar stores data only on your device, you may choose to export a backup file (<code>.json</code>), spreadsheet (<code>.csv</code>), calendar file (<code>.ics</code>), or monthly diary export (<code>.pdf</code> or UTF-8 <code>.txt</code>).</p>
       <ul>
         <li><strong>User-Initiated Only:</strong> Export files are generated strictly when you tap an export button and choose a destination via Android&rsquo;s system Share sheet (such as Google Drive, Files, or email). SomaLunar never writes to public shared folders automatically. Once shared, that file is governed by the privacy policy of the destination service you selected.</li>
-        <li><strong>Backup &amp; Export Encryption Notice:</strong> Standard JSON backups store wellness logs (mood, sleep, habits, period dates) in plaintext JSON so you can inspect or restore them, while My Diary entries are included only as <strong>AES-256-GCM encrypted ciphertext</strong> alongside their wrapped key metadata and recovery question text (plaintext diary entries are never written to JSON backups). Exported CSV, monthly PDF, and UTF-8 TXT diary files are unencrypted. Store all exported files only in trusted, password-protected locations.</li>
+        <li><strong>Backup &amp; Export Encryption Notice:</strong> Standard JSON backups store wellness logs (mood, sleep, optional workouts, habits, period dates) in plaintext JSON so you can inspect or restore them, while My Diary entries are included only as <strong>AES-256-GCM encrypted ciphertext</strong> alongside their wrapped key metadata and recovery question text (plaintext diary entries are never written to JSON backups). Exported CSV, monthly PDF, and UTF-8 TXT diary files are unencrypted. Store all exported files only in trusted, password-protected locations.</li>
         <li><strong>Temporary Cache Cleanup:</strong> Temporary export files written to SomaLunar&rsquo;s private cache directory for Android sharing are automatically purged shortly after app launch, if you cancel sharing, or whenever you run <em>Reset everything</em>.</li>
       </ul>
     </section>
 
     <section class="sec" id="s8">
-      <h2>8. Google Calendar Links &amp; Local Notifications</h2>
+      <h2>8. Home-Screen Widget, Calendar Links &amp; Local Notifications</h2>
       <ul>
-        <li><strong>Google Calendar Deep Links:</strong> In <em>Settings &rarr; Reminders</em>, SomaLunar provides optional links to add a generic daily reminder (&ldquo;SomaLunar: morning check-in&rdquo; or &ldquo;evening check-in&rdquo;) to Google Calendar. Clicking a link asks for your confirmation before opening <code>calendar.google.com</code> in your browser, where Google&rsquo;s Privacy Policy applies.</li>
-        <li><strong>Local Notifications:</strong> Daily reminders are scheduled locally on your phone using Android notifications. SomaLunar uses generic reminder text and does not include cycle, mood, sleep, or private diary content on your lock screen.</li>
+        <li><strong>Android 4&times;1 Home-Screen Widget:</strong> If you optionally place SomaLunar&rsquo;s widget on your Android home screen, it displays only non-sensitive summary text (current lunar day, illumination %, and habit progress) read locally from app-private storage. Private diary entries and sensitive health details never appear on the widget.</li>
+        <li><strong>Google Calendar Deep Links:</strong> In <em>Settings &rarr; Reminders &amp; calendar</em>, SomaLunar provides optional links to add a generic daily reminder (&ldquo;SomaLunar: morning check-in&rdquo; or &ldquo;evening check-in&rdquo;) to Google Calendar. Clicking a link asks for your confirmation before opening <code>calendar.google.com</code> in your browser, where Google&rsquo;s Privacy Policy applies.</li>
+        <li><strong>Local Notifications:</strong> Daily reminders are scheduled locally on your phone using Android notifications. SomaLunar uses generic reminder text and does not include cycle, mood, sleep, workout, or private diary content on your lock screen.</li>
       </ul>
     </section>
 
@@ -278,10 +291,10 @@
       <h2>9. Permissions &amp; Device Access</h2>
       <p>SomaLunar follows a least-privilege permission model:</p>
       <ul>
-        <li><code>INTERNET</code>: Used only when you explicitly tap an external link (such as opening this Privacy Policy or an optional Google Calendar reminder link).</li>
-        <li><code>POST_NOTIFICATIONS</code>: Optional; requested only in context when you tap <em>Enable system notifications</em> for daily local reminders.</li>
+        <li><code>INTERNET</code>: Used only when you explicitly tap an external link inside Settings (opening this Privacy Policy, the User Guide &amp; FAQ, rating SomaLunar on Google Play, or adding an optional Google Calendar reminder).</li>
+        <li><code>POST_NOTIFICATIONS</code>: Optional; requested only in context when you tap to enable daily local reminders.</li>
         <li><code>RECEIVE_BOOT_COMPLETED</code> &amp; <code>WAKE_LOCK</code>: Standard Android system permissions merged by Capacitor Local Notifications and AndroidX WorkManager so your scheduled local reminders survive device reboots reliably.</li>
-        <li><strong>Not Requested:</strong> SomaLunar does <strong>not</strong> request Advertising ID (<code>AD_ID</code>), GPS/location, camera, microphone, contacts, SMS, call logs, exact alarms, or broad external storage permissions.</li>
+        <li><strong>Not Requested:</strong> SomaLunar does <strong>not</strong> request Advertising ID (<code>AD_ID</code>), Health Connect permissions, <code>BODY_SENSORS</code>, <code>READ_HEART_RATE</code>, <code>ACTIVITY_RECOGNITION</code>, GPS/location, camera, microphone, contacts, SMS, call logs, exact alarms, or broad external storage permissions.</li>
       </ul>
     </section>
 
@@ -289,8 +302,8 @@
       <h2>10. Data Retention &amp; Permanent Deletion</h2>
       <ul>
         <li><strong>Retention Period:</strong> Your local data remains on your device for as long as SomaLunar is installed and you choose to keep it. Automatic on-device snapshots are capped at the 2 most recent weekly copies (and can be disabled in Settings).</li>
-        <li><strong>In-App Permanent Erasure:</strong> Go to <em>Settings (gear icon) &rarr; Backup and restore &rarr; Reset everything</em> and type <code>RESET</code>. This permanently deletes all local logs, habits, encrypted diary entries, profile keys, on-device snapshots, temporary cached export files, and all pending local notifications.</li>
-        <li><strong>Uninstall Erasure:</strong> Uninstalling SomaLunar removes all app-private data from your device. (Files you manually exported to Google Drive or another app must be deleted directly from those services.)</li>
+        <li><strong>In-App Permanent Erasure:</strong> Go to <em>Settings (gear icon) &rarr; About &amp; reset &rarr; Reset everything</em> and type <code>RESET</code>. This permanently deletes all local logs, optional workout records, habits, encrypted diary entries, profile keys, on-device snapshots, temporary cached export files, and all pending local notifications.</li>
+        <li><strong>Uninstall Erasure:</strong> Uninstalling SomaLunar removes all app-private data (including widget preferences) from your device. Files you manually exported to Google Drive or another app must be deleted directly from those services.</li>
       </ul>
     </section>
 
@@ -298,7 +311,7 @@
       <h2>11. Your Privacy Rights (GDPR &amp; India DPDP Act, 2023)</h2>
       <p>Depending on your jurisdiction—including the European Economic Area (EEA/UK GDPR) and India (Digital Personal Data Protection Act, 2023)—you have the right to access, correct, export, restrict, or erase your personal data, and to withdraw consent at any time.</p>
       <ul>
-        <li><strong>Self-Service Control:</strong> Because all SomaLunar wellness data lives exclusively on your device, you can exercise access, correction, portability (JSON/CSV/PDF export), and erasure (<em>Reset everything</em>) directly inside the app with immediate effect.</li>
+        <li><strong>Self-Service Control:</strong> Because all SomaLunar wellness data lives exclusively on your device, you can exercise access, correction, portability (JSON/CSV/PDF/TXT export), and erasure (<em>Reset everything</em>) directly inside the app with immediate effect.</li>
         <li><strong>Right to Nominate &amp; Grievance Redressal (India DPDP Act):</strong> Users in India may contact our Grievance Officer below for any privacy inquiry or complaint, and have the right to approach the Data Protection Board of India if a grievance remains unresolved.</li>
       </ul>
     </section>
@@ -314,8 +327,7 @@
       <div class="callout ok">
         <strong>Data Controller / Grievance Officer (India DPDP Act &amp; GDPR Contact):</strong><br>
         <strong>Name:</strong> Rupam Raha (Developer, SomaLunar)<br>
-        <!-- TODO BEFORE PUBLISHING: Replace the placeholder below with your official Play Console support email -->
-        <strong>Email:</strong> <code>[rupamraha89rr@gmail.com]</code><br>
+        <strong>Email:</strong> <a href="mailto:rupamraha89rr@gmail.com">rupamraha89rr@gmail.com</a><br>
         <strong>Location:</strong> West Bengal, India<br>
         <strong>Response Time:</strong> We aim to acknowledge and respond to privacy inquiries within 7 business days (and within statutory timelines under GDPR and the India DPDP Act, 2023).
       </div>
