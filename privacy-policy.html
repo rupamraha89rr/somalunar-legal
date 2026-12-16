@@ -111,7 +111,7 @@
       <div class="meta">
         <span><strong>Effective Date:</strong> December 2, 2026</span>
         <span><strong>Last Updated:</strong> December 16, 2026</span>
-        <span><strong>App Version:</strong> 2.1.12 (Ad-Free)</span>
+        <span><strong>App Version:</strong> 2.1.6 (Ad-Free)</span>
         <span><strong>Developer / Data Fiduciary:</strong> Rupam Raha</span>
       </div>
     </header>
@@ -123,7 +123,7 @@
       </div>
       <div class="sum-card">
         <h3>Zero Ads &amp; Zero Trackers</h3>
-        <p>SomaLunar v2.1.12 contains no advertising SDKs, no analytics trackers, no cloud AI uploads, and collects or shares zero personal or device data with third parties.</p>
+        <p>SomaLunar v2.1.6 contains no advertising SDKs, no analytics trackers, no cloud AI uploads, and collects or shares zero personal or device data with third parties.</p>
       </div>
       <div class="sum-card">
         <h3>Auto Backup Disabled</h3>
@@ -216,13 +216,13 @@
             </tr>
             <tr>
               <td><strong>Home-Screen Widget Summary</strong></td>
-              <td>Non-sensitive daily summary only (current lunar day, illumination %, and habit completion count). Private diary text is never stored here.</td>
+              <td>Non-sensitive daily summary only (date, current lunar day, illumination %, and habit completion count). Private diary text and profile gender/theme preferences are never stored here.</td>
               <td>App-private Android <code>SharedPreferences</code></td>
               <td>No</td>
             </tr>
             <tr>
               <td><strong>On-Device Snapshots</strong></td>
-              <td>Up to 2 automatic weekly recovery snapshots and up to 2 safety snapshots (optional; can be turned off in Settings).</td>
+              <td>Up to 1 automatic weekly recovery snapshot and 1 pre-restore safety snapshot (optional; can be turned off in Settings).</td>
               <td>Device WebView <code>localStorage</code></td>
               <td>No</td>
             </tr>
@@ -254,7 +254,7 @@
       <h2>5. Diary Encryption, PIN Lock &amp; Security Limits</h2>
       <ul>
         <li><strong>My Diary Encryption &amp; Instant Lock:</strong> When you enable My Diary, entries are encrypted on-device using <strong>AES-256-GCM</strong> with a random master key wrapped via <strong>PBKDF2-HMAC-SHA-256 (600,000 iterations)</strong> and a random per-install salt derived from your 6-digit PIN, with exponential lockout backoff after repeated failed attempts. Whenever you lock your phone or switch away from SomaLunar, any open diary draft is automatically encrypted and saved, and the decryption key is cleared from memory immediately so your PIN is required again on return.</li>
-        <li><strong>App Privacy Lock:</strong> The optional app-level PIN lock acts as an on-device privacy screen to deter casual access when reopening the app.</li>
+        <li><strong>App Privacy Lock &amp; Screen Protection:</strong> The optional app-level PIN lock deters casual access when reopening SomaLunar, and the optional <em>Hide in recent apps &amp; screenshots</em> toggle enables Android&rsquo;s <code>FLAG_SECURE</code> flag to blank the app preview card and block screenshots while enabled.</li>
         <li><strong>Important Security Limitation:</strong> Local on-device encryption protects against casual snooping, but a 6-digit numeric PIN has finite entropy and cannot protect against a compromised/rooted device, malware with root access, or someone who knows your PIN or recovery answers. Always protect your device with a strong Android screen lock.</li>
         <li><strong>Plaintext Local Logs &amp; Snapshots:</strong> Non-diary wellness logs (mood, sleep, optional workouts, habits, period dates) and automatic on-device snapshots are stored in standard app-private WebView storage (not encrypted with your diary PIN).</li>
       </ul>
@@ -263,7 +263,7 @@
     <section class="sec" id="s6">
       <h2>6. Third-Party SDKs, Advertising &amp; Analytics</h2>
       <div class="callout ok">
-        <strong>Ad-Free &amp; Tracker-Free:</strong> SomaLunar v2.1.12 does <strong>not</strong> include Google AdMob, advertising identifiers (<code>AD_ID</code>), third-party analytics SDKs, or crash-reporting trackers. No personal, health, or device data is collected or shared with any third party.
+        <strong>Ad-Free &amp; Tracker-Free:</strong> SomaLunar v2.1.6 does <strong>not</strong> include Google AdMob, advertising identifiers (<code>AD_ID</code>), third-party analytics SDKs, or crash-reporting trackers. No personal, health, or device data is collected or shared with any third party.
       </div>
       <p>If advertising or optional cloud backup features are introduced in a future version of SomaLunar, this Privacy Policy and the Google Play Data Safety section will be updated before release.</p>
     </section>
@@ -273,17 +273,17 @@
       <p>Because SomaLunar stores data only on your device, you may choose to export a backup file (<code>.json</code>), spreadsheet (<code>.csv</code>), calendar file (<code>.ics</code>), or monthly diary export (<code>.pdf</code> or UTF-8 <code>.txt</code>).</p>
       <ul>
         <li><strong>User-Initiated Only:</strong> Export files are generated strictly when you tap an export button and choose a destination via Android&rsquo;s system Share sheet (such as Google Drive, Files, or email). SomaLunar never writes to public shared folders automatically. Once shared, that file is governed by the privacy policy of the destination service you selected.</li>
-        <li><strong>Backup &amp; Export Encryption Notice:</strong> Standard JSON backups store wellness logs (mood, sleep, optional workouts, habits, period dates) in plaintext JSON so you can inspect or restore them, while My Diary entries are included only as <strong>AES-256-GCM encrypted ciphertext</strong> alongside their wrapped key metadata and recovery question text (plaintext diary entries are never written to JSON backups). Exported CSV, monthly PDF, and UTF-8 TXT diary files are unencrypted. Store all exported files only in trusted, password-protected locations.</li>
-        <li><strong>Temporary Cache Cleanup:</strong> Temporary export files written to SomaLunar&rsquo;s private cache directory for Android sharing are automatically purged shortly after app launch, if you cancel sharing, or whenever you run <em>Reset everything</em>.</li>
+        <li><strong>Backup &amp; Export Encryption Notice:</strong> Standard JSON backups store wellness logs (mood, sleep, optional workouts, habits, period dates) in plaintext JSON so you can inspect or restore them, and <strong>exclude My Diary by default</strong> so your 6-digit Diary PIN cannot be brute-forced offline from an exported file. If you opt in to <em>Include Private Diary</em> during backup, your diary data is wrapped in an additional <strong>AES-256-GCM</strong> encryption layer derived from a separate user-chosen backup passphrase via <strong>PBKDF2-HMAC-SHA-256 (600,000 iterations)</strong>. Exported CSV, monthly PDF, and UTF-8 TXT diary files are unencrypted. Store all exported files only in trusted, password-protected locations.</li>
+        <li><strong>Narrowed Export Cache &amp; Cleanup:</strong> Temporary export files are written exclusively to a dedicated <code>exports/</code> subdirectory inside SomaLunar&rsquo;s private cache (the only folder exposed to Android&rsquo;s <code>FileProvider</code> for sharing) and are automatically purged on app launch, if you cancel sharing, or whenever you run <em>Reset everything</em>.</li>
       </ul>
     </section>
 
     <section class="sec" id="s8">
       <h2>8. Home-Screen Widget, Calendar Links &amp; Local Notifications</h2>
       <ul>
-        <li><strong>Android 4&times;1 Home-Screen Widget:</strong> If you optionally place SomaLunar&rsquo;s widget on your Android home screen, it displays only non-sensitive summary text (current lunar day, illumination %, and habit progress) read locally from app-private storage. Private diary entries and sensitive health details never appear on the widget.</li>
+        <li><strong>Android 4&times;1 Home-Screen Widget:</strong> If you optionally place SomaLunar&rsquo;s widget on your Android home screen, it displays only non-sensitive summary text (date, current lunar day, illumination %, and habit progress) read locally from app-private storage and automatically resets to neutral copy past midnight. Private diary entries, gender/theme selections, and sensitive health details never appear on or inside widget storage.</li>
         <li><strong>Google Calendar Deep Links:</strong> In <em>Settings &rarr; Reminders &amp; calendar</em>, SomaLunar provides optional links to add a generic daily reminder (&ldquo;SomaLunar: morning check-in&rdquo; or &ldquo;evening check-in&rdquo;) to Google Calendar. Clicking a link asks for your confirmation before opening <code>calendar.google.com</code> in your browser, where Google&rsquo;s Privacy Policy applies.</li>
-        <li><strong>Local Notifications:</strong> Daily reminders are scheduled locally on your phone using Android notifications. SomaLunar uses generic reminder text and does not include cycle, mood, sleep, workout, or private diary content on your lock screen.</li>
+        <li><strong>Local Notifications:</strong> Daily reminders are scheduled locally on your phone using a private Android notification channel (<code>VISIBILITY_PRIVATE</code>), hiding notification text on secure lock screens and using generic reminder copy with no cycle, mood, sleep, workout, or private diary content.</li>
       </ul>
     </section>
 
@@ -293,7 +293,7 @@
       <ul>
         <li><code>INTERNET</code>: Used only when you explicitly tap an external link inside Settings (opening this Privacy Policy, the User Guide &amp; FAQ, rating SomaLunar on Google Play, or adding an optional Google Calendar reminder).</li>
         <li><code>POST_NOTIFICATIONS</code>: Optional; requested only in context when you tap to enable daily local reminders.</li>
-        <li><code>RECEIVE_BOOT_COMPLETED</code> &amp; <code>WAKE_LOCK</code>: Standard Android system permissions merged by Capacitor Local Notifications and AndroidX WorkManager so your scheduled local reminders survive device reboots reliably.</li>
+        <li><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code> &amp; <code>VIBRATE</code> (when merged by AndroidX / Capacitor Local Notifications): Standard system permissions so scheduled local reminders survive device reboots and vibrate gently when enabled.</li>
         <li><strong>Not Requested:</strong> SomaLunar does <strong>not</strong> request Advertising ID (<code>AD_ID</code>), Health Connect permissions, <code>BODY_SENSORS</code>, <code>READ_HEART_RATE</code>, <code>ACTIVITY_RECOGNITION</code>, GPS/location, camera, microphone, contacts, SMS, call logs, exact alarms, or broad external storage permissions.</li>
       </ul>
     </section>
@@ -301,7 +301,7 @@
     <section class="sec" id="s10">
       <h2>10. Data Retention &amp; Permanent Deletion</h2>
       <ul>
-        <li><strong>Retention Period:</strong> Your local data remains on your device for as long as SomaLunar is installed and you choose to keep it. Automatic on-device snapshots are capped at the 2 most recent weekly copies (and can be disabled in Settings).</li>
+        <li><strong>Retention Period:</strong> Your local data remains on your device for as long as SomaLunar is installed and you choose to keep it. Automatic on-device snapshots are capped at 1 latest weekly copy plus 1 pre-restore safety copy (and can be disabled in Settings).</li>
         <li><strong>In-App Permanent Erasure:</strong> Go to <em>Settings (gear icon) &rarr; About &amp; reset &rarr; Reset everything</em> and type <code>RESET</code>. This permanently deletes all local logs, optional workout records, habits, encrypted diary entries, profile keys, on-device snapshots, temporary cached export files, and all pending local notifications.</li>
         <li><strong>Uninstall Erasure:</strong> Uninstalling SomaLunar removes all app-private data (including widget preferences) from your device. Files you manually exported to Google Drive or another app must be deleted directly from those services.</li>
       </ul>
