@@ -66,18 +66,19 @@ footer a:hover{text-decoration:underline}
 </div>
 
 <div class="search-wrap">
-  <input class="search" id="q" type="search" placeholder="Search a question (e.g., breathing, PIN, backup, sleep, shift)…" aria-label="Search FAQ">
+  <input class="search" id="q" type="search" placeholder="Search a question (e.g., breathing, PIN, workout, nap, widget, backup)…" aria-label="Search FAQ">
 </div>
 
 <nav class="quick-nav" aria-label="Topics">
   <a href="#start">Getting Started</a>
   <a href="#checkin">Check-In &amp; Sleep</a>
+  <a href="#workouts">Workouts &amp; Fitness</a>
   <a href="#breathing">Guided Breathing</a>
   <a href="#habits">Habits &amp; Grace Days</a>
   <a href="#diary">My Diary &amp; PIN</a>
-  <a href="#lunar">Lunar Calendar</a>
+  <a href="#lunar">Moon &amp; Calendar</a>
   <a href="#patterns">Patterns &amp; Insights</a>
-  <a href="#privacy">Privacy &amp; Backups</a>
+  <a href="#privacy">Widget, Privacy &amp; Backups</a>
 </nav>
 
 <section class="grp" id="start">
@@ -86,7 +87,7 @@ footer a:hover{text-decoration:underline}
   <details open>
     <summary><span>How do I keep the app simple and uncluttered?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Use only the tools you actually want. Open <b>Settings (gear icon) → Active modules</b> and switch off anything you don't need right now.</p>
+      <p>Use only the tools you actually want. Open <b>Settings (gear icon) &rarr; Active modules</b> and switch off anything you don&rsquo;t need right now (and switch on optional tools like <b>Workouts &amp; Fitness</b> whenever you want them).</p>
       <p class="tip">Turning a module off only hides it—your saved history is never deleted and returns whenever you switch it back on.</p>
     </div>
   </details>
@@ -94,7 +95,7 @@ footer a:hover{text-decoration:underline}
   <details>
     <summary><span>What is the fastest way to use SomaLunar every day?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Stick to the <b>60-Second Daily Check-In</b> on the Today tab. In three quick taps you log your mood, tick today's habits, and optionally add a one-line note to your diary. Once saved, the card folds neatly out of your way.</p>
+      <p>Stick to the <b>60-Second Daily Check-In</b> on the Today tab. In three quick taps you log your mood, tick today&rsquo;s habits, and optionally add a one-line note (with an optional mood chip) straight to My Diary. Once saved, the card folds neatly out of your way.</p>
     </div>
   </details>
 </section>
@@ -105,19 +106,26 @@ footer a:hover{text-decoration:underline}
   <details>
     <summary><span>Do I need a smartwatch or smart ring to use SomaLunar?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Not at all. Go to <b>Settings → Profile, sleep &amp; city → Sleep tracking</b> and pick what fits you:</p>
+      <p>Not at all. Go to <b>Settings &rarr; Profile, sleep &amp; city &rarr; Sleep tracking</b> and pick what fits you:</p>
       <ul>
-        <li><b>Sleep device:</b> logs hours, bedtime, HRV, and resting heart rate.</li>
-        <li><b>Sleep only:</b> hides wearable fields and keeps just hours and bed/wake times.</li>
-        <li><b>I don't track sleep:</b> hides sleep logging completely.</li>
+        <li><b>Sleep wearable:</b> logs bedtime/wake time, sleep hours, naps, HRV, and resting heart rate.</li>
+        <li><b>Sleep only:</b> hides wearable fields and auto-calculates total sleep hours from your Bedtime, Wake time, and any daytime naps.</li>
+        <li><b>I don&rsquo;t track sleep:</b> hides sleep logging completely.</li>
       </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>How do automatic sleep calculation and the +30m Nap button work?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Enter your <b>Bedtime</b> and <b>Wake time</b> (for example, <code>23:15</code> and <code>06:45</code>, or daytime shift sleep like <code>09:00</code> to <code>15:30</code>) and SomaLunar fills in your sleep hours automatically. If you took a nap, tap <b>+30m Nap</b> once per 30 minutes (30m, 60m, 90m, 120m, and more)—it adds directly into your 24-hour total sleep with a clear breakdown, and you can still fine-tune the total manually anytime.</p>
     </div>
   </details>
 
   <details>
     <summary><span>How does Shift Work mode help rotating schedules?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Turn on <b>Shift work</b> under <b>Settings → Profile, sleep &amp; city</b>. Then open <b>Settings → Reminders &amp; calendar</b> and switch on <b>Different times for shifts</b> to set separate Day, Night, and Off reminders, and tag each day on Today so recovery notes adapt to 24-hour rest.</p>
+      <p>Turn on <b>Shift work</b> under <b>Settings &rarr; Profile, sleep &amp; city</b>. Then open <b>Settings &rarr; Reminders &amp; calendar</b> and switch on <b>Different times for shifts</b> to set separate Day, Night, and Off reminders, and tag each day on Today so recovery notes adapt to 24-hour rest.</p>
     </div>
   </details>
 
@@ -125,6 +133,25 @@ footer a:hover{text-decoration:underline}
     <summary><span>How do I edit or log a past date?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
       <p>On Today, open <b>Full daily log &amp; past dates</b>, pick any previous date, update your numbers or notes, and tap <b>Save day</b>. For habits, just tap the <b>&lsaquo;</b> arrow next to the date at the top of the Habits tab.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" id="workouts">
+  <h2 class="grp-title"><i></i>Workouts &amp; Fitness (Optional)</h2>
+
+  <details>
+    <summary><span>How do I turn on Workouts &amp; Fitness?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Workouts &amp; Fitness is kept off by default to keep your Today screen clutter-free. To enable it, go to <b>Settings &rarr; Active modules</b> and switch on <b>Workouts &amp; Fitness</b>. A compact <b>+ Log</b> bar appears on Today where you can manually log sessions from your own watch, ring, or treadmill—no sensor or Health Connect permissions are requested.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>What is TRIMP Load and how does Training &amp; Evolution work?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p><b>TRIMP Load</b> combines your workout duration and heart-rate intensity (or effort RPE if heart rate isn&rsquo;t entered) into a single score so you can compare walks, runs, cycling, yoga, or HIIT on one scale.</p>
+      <p>As you log sessions, <b>Patterns &rarr; Trends</b> and <b>Deep Insights</b> track your 7-day vs. 28-day load balance, burn rate (kcal/min), aerobic efficiency, and late-workout sleep impact—offering one practical next step (such as building steadily, stepping up safely, or taking a lighter recovery window). General fitness guidance only, not medical advice.</p>
     </div>
   </details>
 </section>
@@ -138,7 +165,7 @@ footer a:hover{text-decoration:underline}
       <ul>
         <li><b>Relax (5-0-5-0):</b> Smooth, equal inhale and exhale to settle tension anytime.</li>
         <li><b>Focus (4-4-4-4):</b> Steady box breathing before deep work or tough moments.</li>
-        <li><b>Wind down (4-5-8-0):</b> Longer exhale (2× inhale) to help your body downshift before rest.</li>
+        <li><b>Wind down (4-5-8-0):</b> Longer exhale (2&times; inhale) to help your body downshift before rest.</li>
         <li><b>Custom:</b> Adjust any phase with + / &minus; and tap <b>Save as Custom</b>.</li>
       </ul>
       <p class="tip">You can mix and match Breath Swell, Rainforest Rain, Zen Bell, and Voice Guide—or turn all audio off for silent visual pacing.</p>
@@ -148,7 +175,7 @@ footer a:hover{text-decoration:underline}
   <details>
     <summary><span>How are my breathing days tracked?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Finishing a session saves your minutes to today's log automatically. You'll see your weekly count on Today's Guided Breathing card, and tapping <b>Breathing tracker</b> inside Guided Breathing opens your 7-day dot strip, streak, and monthly minutes.</p>
+      <p>Finishing a session saves your minutes to today&rsquo;s log automatically. You&rsquo;ll see your weekly count on Today&rsquo;s Guided Breathing card, and tapping <b>Breathing tracker</b> inside Guided Breathing opens your 7-day dot strip, streak, and monthly minutes.</p>
     </div>
   </details>
 </section>
@@ -159,21 +186,21 @@ footer a:hover{text-decoration:underline}
   <details>
     <summary><span>What is a Grace Day?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Life happens—travel, illness, or exhausting shifts shouldn't erase weeks of consistency. Tap <b>Grace</b> on the Habits header to mark a rest day. You get <b>1 Grace Day per week</b> to pause your streak safely without breaking it.</p>
+      <p>Life happens—travel, illness, or exhausting shifts shouldn&rsquo;t erase weeks of consistency. Tap <b>Grace</b> on the Habits header to mark a rest day. You get <b>1 Grace Day per week</b> to pause your streak safely without breaking it.</p>
     </div>
   </details>
 
   <details>
     <summary><span>What is the difference between Yes/No and Measurable habits?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Use <b>Yes / No</b> for simple daily actions (like "Meditate"). Use <b>Measurable</b> when you want a unit and daily target (like "Walk 30 min" or "Read 15 pages"). Your 7-day strip reflects each day as a miniature moon phase—a crescent for partial effort, a glowing full moon when you hit your target, and an emerald crescent for Grace Days. Tap any moon to peek at that day's numbers.</p>
+      <p>Use <b>Yes / No</b> for simple daily actions (like &ldquo;Meditate&rdquo; or &ldquo;Journaling&rdquo;). Use <b>Measurable</b> when you want a unit and daily target (like &ldquo;Walk 30 min&rdquo; or &ldquo;Read 15 pages&rdquo;). Your 7-day strip reflects each day as a miniature moon phase—a crescent for partial effort, a glowing full moon when you hit your target, and an emerald crescent for Grace Days. Tap any moon to peek at that day&rsquo;s numbers.</p>
     </div>
   </details>
 
   <details>
     <summary><span>Where do I create weekly or monthly goals?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Scroll to the bottom of the <b>Habits</b> tab and open <b>My Goals → + Add a goal</b>. You can create your own <b>Weekly</b> or <b>Monthly</b> targets for diary days, habit days, or average sleep while keeping Today clean.</p>
+      <p>Scroll to the bottom of the <b>Habits</b> tab and open <b>My Goals &rarr; + Add a goal</b>. You can create your own <b>Weekly</b> or <b>Monthly</b> targets for diary days, habit days, or average sleep while keeping Today clean.</p>
     </div>
   </details>
 </section>
@@ -184,14 +211,21 @@ footer a:hover{text-decoration:underline}
   <details>
     <summary><span>How is My Diary kept private?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Your diary pages are encrypted directly on your phone using your personal 6-digit PIN before being saved. Nothing is uploaded to any server, and not even the developer can read your writing.</p>
+      <p>Your diary pages are encrypted directly on your phone using your personal 6-digit PIN (entered on the tappable &#128274; PIN pad). Whenever you lock your phone or switch apps, any unsaved writing is encrypted automatically and My Diary locks immediately. Nothing is uploaded to any server, and not even the developer can read your writing.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary><span>Where did Mindset Mirror move, and how does it work?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>To keep <b>My Diary</b> focused strictly on writing, <b>Diary Mindset Mirror</b> lives exclusively in <b>Patterns &rarr; Deep Insights</b>. You can jump straight to it anytime by tapping the <b>&#10022; Mindset Mirror &rsaquo;</b> pill inside My Diary. It reads recurring themes and emotional tone 100% offline on your phone.</p>
     </div>
   </details>
 
   <details>
     <summary><span>What if I forget my Diary PIN?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Tap <b>Forgot PIN?</b> on the unlock screen and answer the two security questions you set up. That lets you pick a new 6-digit PIN while keeping all your existing pages intact.</p>
+      <p>Tap <b>Forgot</b> on the diary PIN pad and answer the two security questions you set up. That lets you pick a new 6-digit PIN while keeping all your existing pages intact.</p>
     </div>
   </details>
 
@@ -207,11 +241,18 @@ footer a:hover{text-decoration:underline}
   <h2 class="grp-title"><i></i>Moon Rhythm &amp; Lunar Calendar</h2>
 
   <details>
+    <summary><span>How do I view today&rsquo;s lunar tips and Time Capsule?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Tap the <b>&#10022; Day Trivia &#8635;</b> pill on Today&rsquo;s Moon card to flip it over. The back side shows today&rsquo;s morning/evening rhythm, <b>Good for / Avoid</b> cues, your <b>Last Cycle Time Capsule</b> (your logged Mood and Stress on the same lunar day last month), and exact countdowns to <b>Full Moon (Purnima)</b> and <b>New Moon (Amavasya)</b>. Tap <b>&#8635; Moon</b> to flip back.</p>
+    </div>
+  </details>
+
+  <details>
     <summary><span>What do Paksha, Tithi, Purnima, and Amavasya mean?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
       <ul>
         <li><b>Paksha:</b> Each lunar month has two 15-day halves—<b>Shukla</b> (waxing toward Full Moon) and <b>Krishna</b> (waning toward New Moon).</li>
-        <li><b>Tithi:</b> A lunar day (1 to 15) within each half.</li>
+        <li><b>Tithi:</b> A lunar day (1 to 15) within each half, calculated at local sunrise (Udaya Tithi) consistently across Today, My Diary, and the Lunar Calendar.</li>
         <li><b>Purnima &amp; Amavasya:</b> Full Moon and New Moon.</li>
       </ul>
       <p class="tip">You can tap the Tithi name right on the Today Moon card anytime for a quick refresher.</p>
@@ -221,7 +262,7 @@ footer a:hover{text-decoration:underline}
   <details>
     <summary><span>Why does SomaLunar ask for my city (without GPS)?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Your city's coordinates are used purely offline on your phone to calculate accurate local sunrise, sunset, and Udaya Tithi (sunrise lunar day). SomaLunar never requests GPS or location permission.</p>
+      <p>Your city&rsquo;s coordinates are used purely offline on your phone to calculate accurate local sunrise, sunset, and Udaya Tithi (sunrise lunar day). SomaLunar never requests GPS or location permission.</p>
     </div>
   </details>
 </section>
@@ -235,7 +276,7 @@ footer a:hover{text-decoration:underline}
       <ul>
         <li><b>3+ days:</b> Early trends and personal summaries begin.</li>
         <li><b>5+ days:</b> Personal sleep/HRV baseline unlocks.</li>
-        <li><b>7–10+ days:</b> Weekday habit patterns and reliable correlations appear.</li>
+        <li><b>7&ndash;10+ days:</b> Weekday habit patterns and reliable correlations appear.</li>
       </ul>
       <p>Everything is computed privately on your device—no AI cloud or external servers are used.</p>
     </div>
@@ -250,35 +291,43 @@ footer a:hover{text-decoration:underline}
 </section>
 
 <section class="grp" id="privacy">
-  <h2 class="grp-title"><i></i>Privacy, Backups &amp; Changing Phones</h2>
+  <h2 class="grp-title"><i></i>Widget, Privacy &amp; Backups</h2>
+
+  <details>
+    <summary><span>How do I add the SomaLunar Home-Screen Widget on Android?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Long-press an empty space on your Android home screen, tap <b>Widgets</b>, find <b>SomaLunar Today</b>, and drag the compact 4&times;1 bar onto your screen. It shows today&rsquo;s lunar day and habit progress with one-tap shortcuts to Check-In, Habits, and Diary.</p>
+      <p class="tip">Your private diary text is never displayed on the home-screen widget—tapping &#128274; Diary always requires your PIN.</p>
+    </div>
+  </details>
 
   <details>
     <summary><span>What happens to my data if I uninstall the app or change phones?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Because SomaLunar stores everything strictly on your phone (with zero cloud sync), uninstalling removes your data. Before switching phones or reinstalling, go to <b>Settings → Privacy &amp; backup → Save or share a backup file</b> and save it somewhere private (like your own Drive or Files folder).</p>
+      <p>Because SomaLunar stores everything strictly on your phone (with zero cloud sync), uninstalling removes your data. Before switching phones or reinstalling, go to <b>Settings &rarr; Privacy &amp; backup &rarr; Save or share a backup file</b> and save it somewhere private (like your own Drive or Files folder).</p>
     </div>
   </details>
 
   <details>
     <summary><span>How do I restore a backup safely?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Tap <b>Restore backup → From a backup file (.json)</b> and pick your saved file. SomaLunar shows a preview first and automatically saves a safety copy of your current data before replacing or merging.</p>
+      <p>Tap <b>Restore backup &rarr; From a backup file (.json)</b> and pick your saved file. SomaLunar shows a preview first and automatically saves a safety copy of your current data before replacing or merging.</p>
     </div>
   </details>
 
   <details>
-    <summary><span>My daily reminder notifications aren't arriving on time. What should I check?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <summary><span>My daily reminder notifications aren&rsquo;t arriving on time. What should I check?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Open <b>Settings → Reminders &amp; calendar</b>, tap to enable daily reminders, and then tap <b>Send test notification</b>. If reminders are delayed when your screen is off, open your Android phone's <b>App Info → SomaLunar → Battery</b> and set it to <b>Unrestricted</b> so Android doesn't put alarms to sleep.</p>
+      <p>Open <b>Settings &rarr; Reminders &amp; calendar</b>, tap to enable daily reminders, and then tap <b>Send test notification</b>. If reminders are delayed when your screen is off, open your Android phone&rsquo;s <b>App Info &rarr; SomaLunar &rarr; Battery</b> and set it to <b>Unrestricted</b> so Android doesn&rsquo;t put alarms to sleep.</p>
     </div>
   </details>
 </section>
 
-<div class="empty" id="empty">No matching questions found. Try a shorter keyword like <b>sleep</b>, <b>PIN</b>, or <b>backup</b>.</div>
+<div class="empty" id="empty">No matching questions found. Try a shorter keyword like <b>sleep</b>, <b>workout</b>, <b>widget</b>, <b>PIN</b>, or <b>backup</b>.</div>
 
 <footer>
   <p>SomaLunar is a general wellness companion and not a medical tool.</p>
-  <p><a href="./privacy-policy.html">Privacy Policy</a> · SomaLunar v2.1.10</p>
+  <p><a href="./privacy-policy.html">Privacy Policy</a> · SomaLunar v2.1.12</p>
 </footer>
 
 <script>
