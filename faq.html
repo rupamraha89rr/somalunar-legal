@@ -297,14 +297,14 @@ footer a:hover{text-decoration:underline}
     <summary><span>How do I add the SomaLunar Home-Screen Widget on Android?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
       <p>Long-press an empty space on your Android home screen, tap <b>Widgets</b>, find <b>SomaLunar Today</b>, and drag the compact 4&times;1 bar onto your screen. It shows today&rsquo;s lunar day and habit progress with one-tap shortcuts to Check-In, Habits, and Diary.</p>
-      <p class="tip">Your private diary text is never displayed on the home-screen widget—tapping &#128274; Diary always requires your PIN.</p>
+      <p class="tip">Your private diary text and profile preferences are never stored on the widget—tapping &#128274; Diary always requires your PIN, and the widget automatically resets to neutral text past midnight until you open today&rsquo;s space.</p>
     </div>
   </details>
 
   <details>
     <summary><span>What happens to my data if I uninstall the app or change phones?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Because SomaLunar stores everything strictly on your phone (with zero cloud sync), uninstalling removes your data. Before switching phones or reinstalling, go to <b>Settings &rarr; Privacy &amp; backup &rarr; Save or share a backup file</b> and save it somewhere private (like your own Drive or Files folder).</p>
+      <p>Because SomaLunar stores everything strictly on your phone (with zero cloud sync), uninstalling removes your data. Before switching phones or reinstalling, go to <b>Settings &rarr; Privacy &amp; backup &rarr; Save or share a backup file</b> and save it somewhere private (like your own Drive or Files folder).</p><p class="tip">To keep your 6-digit Diary PIN safe from offline guessing, Private Diary is excluded from JSON backups by default. When moving to a new phone, check <b>Include Private Diary</b> and set a separate strong backup passphrase (8+ characters) to wrap your diary safely.</p>
     </div>
   </details>
 
@@ -318,7 +318,17 @@ footer a:hover{text-decoration:underline}
   <details>
     <summary><span>My daily reminder notifications aren&rsquo;t arriving on time. What should I check?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
     <div class="ans">
-      <p>Open <b>Settings &rarr; Reminders &amp; calendar</b>, tap to enable daily reminders, and then tap <b>Send test notification</b>. If reminders are delayed when your screen is off, open your Android phone&rsquo;s <b>App Info &rarr; SomaLunar &rarr; Battery</b> and set it to <b>Unrestricted</b> so Android doesn&rsquo;t put alarms to sleep.</p>
+      <p>Open <b>Settings &rarr; Reminders &amp; calendar</b>, tap to enable daily reminders, and then tap <b>Send test notification</b>. Daily reminders use a private lock-screen channel so notification text stays hidden while your phone is locked.</p>
+      <ul>
+        <li><b>Standard Android / Pixel / Samsung:</b> Open <b>App Info &rarr; SomaLunar &rarr; Battery</b> and choose <b>Unrestricted</b>.</li>
+        <li><b>Xiaomi / Redmi / POCO (MIUI / HyperOS):</b> Open <b>Settings &rarr; Apps &rarr; Manage apps &rarr; SomaLunar</b>, turn on <b>Autostart</b>, and under <b>Battery saver</b> select <b>No restrictions</b>.</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary><span>How do I hide SomaLunar in Recent Apps and block screenshots?</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+    <div class="ans">
+      <p>Go to <b>Settings &rarr; Privacy &amp; backup &rarr; Privacy &amp; app screen lock</b> and turn on <b>Hide in recent apps &amp; screenshots</b>. While enabled, Android blanks SomaLunar&rsquo;s preview card in your app switcher and prevents screenshots.</p>
     </div>
   </details>
 </section>
@@ -327,7 +337,7 @@ footer a:hover{text-decoration:underline}
 
 <footer>
   <p>SomaLunar is a general wellness companion and not a medical tool.</p>
-  <p><a href="./privacy-policy.html">Privacy Policy</a> · SomaLunar v2.1.12</p>
+  <p><a href="./privacy-policy.html">Privacy Policy</a> · SomaLunar v2.1.6</p>
 </footer>
 
 <script>
