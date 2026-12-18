@@ -291,7 +291,7 @@
       <h2>9. Permissions &amp; Device Access</h2>
       <p>SomaLunar follows a least-privilege permission model:</p>
       <ul>
-        <li><code>INTERNET</code>: Used only when you explicitly tap an external link inside Settings (opening this Privacy Policy, the User Guide &amp; FAQ, rating SomaLunar on Google Play, or adding an optional Google Calendar reminder).</li>
+        <li><strong>No Network Permission (<code>INTERNET</code> Removed):</strong> SomaLunar explicitly removes <code>android.permission.INTERNET</code> from its Android manifest. External links you tap in Settings (Privacy Policy, User Guide &amp; FAQ, Play Store rating, or Google Calendar) are handed directly to your phone&rsquo;s browser app.</li>
         <li><code>POST_NOTIFICATIONS</code>: Optional; requested only in context when you tap to enable daily local reminders.</li>
         <li><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code> &amp; <code>VIBRATE</code> (when merged by AndroidX / Capacitor Local Notifications): Standard system permissions so scheduled local reminders survive device reboots and vibrate gently when enabled.</li>
         <li><strong>Not Requested:</strong> SomaLunar does <strong>not</strong> request Advertising ID (<code>AD_ID</code>), Health Connect permissions, <code>BODY_SENSORS</code>, <code>READ_HEART_RATE</code>, <code>ACTIVITY_RECOGNITION</code>, GPS/location, camera, microphone, contacts, SMS, call logs, exact alarms, or broad external storage permissions.</li>
